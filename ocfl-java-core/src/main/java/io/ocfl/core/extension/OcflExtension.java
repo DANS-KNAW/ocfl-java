@@ -35,4 +35,11 @@ public interface OcflExtension {
      * @return extension name
      */
     String getExtensionName();
+
+    /**
+     * This method is called when an OCFL object is validated. It allows the extension to perform its own validation.
+     *
+     * @param context validation context
+     */
+    default void validate(ValidationContext context) {}
 }
